@@ -71,7 +71,7 @@
   <project path="external/zlib-ng" name="android_external_zlib-ng" remote="alai" />
   <project path="depth_models" name="depth_models" remote="alai" />
   <project path="system/config" name="android_system_config" remote="alai" />
-  <project path="packages/apps/Singularity" name="android_packages_apps_Singularity" remote="alai" />
+  <project path="packages/apps/AlaiPlus" name="android_packages_apps_AlaiPlus" remote="alai" />
   <project path="packages/apps/LockStyles" name="android_packages_apps_LockStyles" remote="alai" />
   <project path="packages/apps/AlaiMonet" name="android_packages_apps_AlaiMonet" remote="alai" />
   <project path="packages/apps/AxThemeStore" name="android_packages_apps_AxThemeStore" remote="alai" />
