@@ -75,7 +75,7 @@
   <project path="packages/apps/LockStyles" name="android_packages_apps_LockStyles" remote="alai" />
   <project path="packages/apps/AlaiMonet" name="android_packages_apps_AlaiMonet" remote="alai" />
   <project path="packages/apps/AxThemeStore" name="android_packages_apps_AxThemeStore" remote="alai" />
-  <project path="packages/apps/AppLocker" name="packages_apps_AppLocker" remote="lunaris-aosp" />
+  <project path="packages/apps/AppLocker" name="android_packages_apps_AppLocker" remote="alai" />
   <project path="packages/apps/Sandbox" name="android_packages_apps_Sandbox" remote="alai" />
   <project path="packages/apps/OptimizationEngine" name="android_packages_apps_OptimizationEngine" remote="alai" />
   <project path="packages/apps/GameSpace" name="android_packages_apps_GameSpace" remote="alai" />
@@ -112,6 +112,7 @@
   <project path="vendor/pixel-style" name="android_vendor_pixel-style" remote="alai" />
   <project path="packages/apps/Aperture" name="android_packages_apps_Aperture" remote="alai" />
   <project path="packages/apps/AlaiFiles" name="android_packages_apps_AlaiFiles" remote="alai" />
+  <project path="packages/apps/AlaiParallelSpace" name="android_packages_apps_AlaiParallelSpace" remote="alai" />
   <project path="packages/apps/AlaiCLOSetupWizard" name="android_packages_apps_AlaiCLOSetupWizard" remote="alai" />
   <remove-project name="platform/packages/modules/adb" />
   <project path="packages/modules/adb" name="android_packages_modules_adb" remote="alai" />
